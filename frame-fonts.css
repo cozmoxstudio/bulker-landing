@@ -1,0 +1,6 @@
+@font-face{font-family:'AlanSans';src:url('./fonts/AlanSans.woff2') format('woff2');font-weight:100 900;font-display:block}
+@font-face{font-family:'IBMPlexSansArabic';src:url('./fonts/IBMPlexSansArabic.woff2') format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'IBMPlexSansArabic-Medium';src:url('./fonts/IBMPlexSansArabic-Medium.woff2') format('woff2');font-weight:500;font-display:block}
+@font-face{font-family:'IBMPlexSansArabic-SemiBold';src:url('./fonts/IBMPlexSansArabic-SemiBold.woff2') format('woff2');font-weight:600;font-display:block}
+@font-face{font-family:'IBMPlexSansArabic-Bold';src:url('./fonts/IBMPlexSansArabic-Bold.woff2') format('woff2');font-weight:700;font-display:block}
+@font-face{font-family:'JetBrainsMono';src:url('./fonts/JetBrainsMono.woff2') format('woff2');font-weight:500;font-display:block}
